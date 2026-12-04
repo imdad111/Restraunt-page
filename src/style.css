@@ -1,0 +1,167 @@
+/* ---------- Base ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  line-height: 1.7;
+  color: #2b2b2b;
+  background: #faf8f5;
+}
+
+/* ---------- Navigation ---------- */
+#header-nav {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  padding: 24px;
+}
+
+#header-nav button {
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  padding: 0 0 2px;
+  font: inherit;
+  font-size: 15px;
+  color: #2b2b2b;
+  cursor: pointer;
+}
+
+#header-nav button:hover {
+  color: #8a6d3b;
+  border-bottom-color: #8a6d3b;
+}
+
+/* ---------- Page container ---------- */
+#content {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 24px 24px 64px;
+  text-align: center;
+}
+
+/* ---------- Headline + tagline ---------- */
+#content header {
+  margin-bottom: 32px;
+}
+
+#content h1 {
+  margin: 0;
+  font-family: "Playfair Display", Georgia, serif;
+  font-weight: 500;
+  font-size: 3rem;
+  letter-spacing: 1px;
+}
+
+#content header p {
+  margin: 8px 0 0;
+  font-size: 1.1rem;
+  color: #6b6b6b;
+}
+
+/* ---------- Image ---------- */
+#content img {
+  display: block;
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* ---------- Text sections (Home + About story) ---------- */
+#content section {
+  max-width: 620px;
+  margin: 48px auto 0;
+}
+
+#content h2 {
+  margin: 0 0 16px;
+  font-family: "Playfair Display", Georgia, serif;
+  font-weight: 500;
+  font-size: 1.9rem;
+}
+
+#content section p {
+  margin: 0 0 14px;
+}
+
+/* Divider line above the welcome text on the Home page */
+#content img + section {
+  padding-top: 40px;
+  border-top: 1px solid #ddd6cb;
+}
+
+/* ---------- Menu page ---------- */
+#content .menu-list {
+  text-align: left;
+}
+
+#content .menu-item {
+  padding: 20px 0;
+  border-bottom: 1px solid #ddd6cb;
+}
+
+#content .menu-item-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+#content .menu-item h3 {
+  margin: 0;
+  font-family: "Playfair Display", Georgia, serif;
+  font-weight: 500;
+  font-size: 1.2rem;
+}
+
+#content .menu-item span {
+  color: #8a6d3b;
+  font-weight: 500;
+}
+
+#content .menu-item p {
+  margin: 4px 0 0;
+  color: #6b6b6b;
+}
+
+/* ---------- About page values ---------- */
+#content .values {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 48px;
+  padding-top: 40px;
+  border-top: 1px solid #ddd6cb;
+}
+
+#content .values h3 {
+  margin: 0 0 8px;
+  font-size: 13px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #8a6d3b;
+}
+
+#content .values p {
+  margin: 0;
+  max-width: 160px;
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 600px) {
+  #content h1 {
+    font-size: 2.2rem;
+  }
+
+  #content img {
+    height: 260px;
+  }
+
+  #content .values {
+    gap: 32px;
+  }
+}
